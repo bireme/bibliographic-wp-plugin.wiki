@@ -1,0 +1,1 @@
+Documento de instalação:   https://github.com/bireme/bibliographic-wp-plugin
